@@ -105,7 +105,7 @@ namespace apn::auto_ducker
 		auto find_layer_end = find_layer_start + nb_target_layers;
 
 		// 検索範囲のレイヤーを走査します。
-		for(auto layer = find_layer_start; layer < find_layer_end; layer++)
+		for (auto layer = find_layer_start; layer < find_layer_end; layer++)
 		{
 			// レイヤーが無効の場合は何もしません。
 			if (!audio->edit->get_layer_enable(layer)) continue;
